@@ -11,6 +11,7 @@ from urirun_connector_vql import (
 )
 
 ROUTES = {
+    "vql://host/doctor/query/report",
     "vql://host/image/query/analyze",
     "vql://host/image/query/regions",
     "vql://host/image/query/diagnose",
