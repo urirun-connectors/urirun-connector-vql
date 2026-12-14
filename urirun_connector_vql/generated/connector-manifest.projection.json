@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:8419f1d5618fdbee57348e3b027f210a6fc0821dcdf71cbfb4b2d1ccc7e2c1c2",
+      "effects": [
+        "read"
+      ],
+      "id": "vql",
+      "name": "VQL",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_vql/connector.manifest.json",
+      "uri": "connector://vql"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_MANIFEST_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_vql/connector.registry.policy",
+  "spec_sha256": "sha256:686de5c7e8b0ac6dfa707a2d99ba1d76e0a4e4bbc008b1bf5c87d3be815ba4fc",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
